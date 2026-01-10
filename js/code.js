@@ -46,3 +46,30 @@ const observer = new IntersectionObserver(
 revealElements.forEach(element => {
   observer.observe(element);
 });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+var qrcode = new QRCode(document.getElementById("qrcode"), {
+        width: 160,
+        height: 160
+    });
+
+    function generateQR() {
+        var link = document.getElementById("qr-input").value;
+        if (link.trim() !== "") {
+            qrcode.makeCode(link);
+        } else {
+            alert("Please enter a link first!");
+        }
+    }
