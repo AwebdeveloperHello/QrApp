@@ -6,7 +6,7 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    min-height: 100vh;
+
 }
 
 h1 {
@@ -174,18 +174,49 @@ h2 {
 
 }
 
+.Rim3 {
+    background: -webkit-linear-gradient(#ffffff, #82e4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 7vw;
+
+}
+
+.Rim4 {
+    background: -webkit-linear-gradient(#ffffff, #ffeb66);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 7vw;
+
+}
+
+.Rim5 {
+    background: -webkit-linear-gradient(#ffffff, #ed66ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 7vw;
+
+}
+
 .main2 {
     padding: 0px;
 }
 
 
 .info {
-    width: 20vw;
-    margin-left: -35vw;
-    margin-top: -5vw;
+    width: 70vw;
+    margin-left: -10vw;
+    margin-top: -2vw;
+    display: flex;
+    gap: 15vw;
 }
 
 p {
     color: azure;
     font-size: 2.5vw;
 }
+
+
+
+
+
