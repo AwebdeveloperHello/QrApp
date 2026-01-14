@@ -217,6 +217,17 @@ p {
 }
 
 
+button:hover {
+    background-color: hsl(0, 0%, 20%);
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+
+
+
+
+
 
 
 
